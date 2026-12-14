@@ -1,0 +1,5 @@
+# Archivos locales que no van al perfil
+saiosa-perfil-github.zip
+Vista previa README.html
+.DS_Store
+__pycache__/
